@@ -51,7 +51,7 @@ export default function Landing() {
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5">
           <Logo />
           <nav className="hidden items-center gap-8 text-sm text-ink-600 md:flex" aria-label="Sections">
-            <a href="#features" className="hover:text-ink-900">Features</a><a href="#how" className="hover:text-ink-900">How it works</a><a href="#benefits" className="hover:text-ink-900">Benefits</a>
+            <a href="#features" className="hover:text-ink-900">Features</a><a href="#how" className="hover:text-ink-900">How it works</a><a href="#benefits" className="hover:text-ink-900">Benefits</a><a href="#about" className="hover:text-ink-900">About</a>
           </nav>
           <div className="flex items-center gap-2">
             {user ? <Link to="/dashboard" className="btn-primary">Open dashboard</Link> : (<><Link to="/login" className="btn-ghost">Login</Link><Link to="/register" className="btn-primary hidden sm:inline-flex">Get Started</Link></>)}
@@ -118,6 +118,60 @@ export default function Landing() {
           </ul>
         </div>
       </section>
+      
+      <section id="about" className="border-t border-ink-100 bg-[#F5F6FA] py-24">
+        <div className="mx-auto max-w-6xl px-5">
+          <div className="mx-auto max-w-3xl text-center">
+            <span className="text-sm font-semibold uppercase tracking-wider text-violet-600">
+              About Our Project
+            </span>
+            <h2 className="mt-3 text-3xl font-semibold text-ink-900 sm:text-4xl">
+              Meet the Team Behind ResumeIQ
+            </h2>
+            <p className="mt-5 leading-relaxed text-ink-500">
+              ResumeIQ is a college mini project designed to help students and
+              job seekers understand their resumes, estimate ATS compatibility,
+              identify skill gaps and improve their job applications.
+            </p>
+          </div>
+
+          <div className="mt-12 grid gap-6 md:grid-cols-2">
+            <div className="rounded-xl border border-ink-100 bg-white p-8 shadow-sm">
+              <h3 className="text-xl font-semibold text-ink-900">
+                Dipanshu Mishra
+              </h3>
+              <p className="mt-2 text-sm font-medium text-violet-600">
+                Project Team Member
+              </p>
+              <p className="mt-4 text-sm leading-relaxed text-ink-500">
+                B.Tech Computer Science student. Contributed to the development
+                of ResumeIQ.
+              </p>
+            </div>
+
+            <div className="rounded-xl border border-ink-100 bg-white p-8 shadow-sm">
+              <h3 className="text-xl font-semibold text-ink-900">
+                Utkarsh Chaturvedi
+              </h3>
+              <p className="mt-2 text-sm font-medium text-violet-600">
+                Project Team Member
+              </p>
+              <p className="mt-4 text-sm leading-relaxed text-ink-500">
+                Contributed to the development of ResumeIQ.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-8 rounded-xl bg-ink-900 p-8 text-center text-white">
+            <h3 className="text-xl font-semibold">Technology Stack</h3>
+            <p className="mt-3 text-sm leading-relaxed text-ink-200">
+              React, Node.js, Express.js, SQLite and other technologies used
+              in the project.
+            </p>
+          </div>
+        </div>
+      </section>
+
 
       <footer className="border-t border-ink-100 py-10">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 text-sm text-ink-500">
