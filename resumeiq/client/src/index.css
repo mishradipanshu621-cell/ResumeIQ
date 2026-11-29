@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-[#F5F6FA] font-sans text-ink-800 antialiased; }
+  h1, h2, h3, h4 { @apply font-display text-ink-900 tracking-tight; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-violet-500; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-ink-900 text-white hover:bg-ink-800; }
+  .btn-accent { @apply btn bg-violet-600 text-white hover:bg-violet-700; }
+  .btn-ghost { @apply btn border border-ink-200 bg-white text-ink-800 hover:bg-ink-50; }
+  .btn-danger { @apply btn bg-rose-600 text-white hover:bg-rose-700; }
+  .input { @apply w-full rounded-lg border border-ink-200 bg-white px-3.5 py-2.5 text-sm text-ink-900 placeholder:text-ink-300 transition focus:border-violet-500 focus:outline-none focus:ring-2 focus:ring-violet-200; }
+  .label { @apply mb-1.5 block text-sm font-medium text-ink-700; }
+  .card { @apply rounded-xl border border-ink-100 bg-white; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+@keyframes riq-spin { to { transform: rotate(360deg); } }
+.riq-spin { animation: riq-spin 0.8s linear infinite; }
+@keyframes riq-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.riq-rise { animation: riq-rise 0.5s ease-out both; }
