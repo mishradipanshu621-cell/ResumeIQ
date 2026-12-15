@@ -118,7 +118,7 @@ export default function Landing() {
           </ul>
         </div>
       </section>
-      
+
       <section id="about" className="border-t border-ink-100 bg-[#F5F6FA] py-24">
         <div className="mx-auto max-w-6xl px-5">
           <div className="mx-auto max-w-3xl text-center">
@@ -135,7 +135,7 @@ export default function Landing() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-6 md:grid-cols-2">
+          <div className="mt-12 grid gap-6 md:grid-cols-3">
             <div className="rounded-xl border border-ink-100 bg-white p-8 shadow-sm">
               <h3 className="text-xl font-semibold text-ink-900">
                 Dipanshu Mishra
@@ -152,6 +152,18 @@ export default function Landing() {
             <div className="rounded-xl border border-ink-100 bg-white p-8 shadow-sm">
               <h3 className="text-xl font-semibold text-ink-900">
                 Utkarsh Chaturvedi
+              </h3>
+              <p className="mt-2 text-sm font-medium text-violet-600">
+                Project Team Member
+              </p>
+              <p className="mt-4 text-sm leading-relaxed text-ink-500">
+                Contributed to the development of ResumeIQ.
+              </p>
+            </div>
+
+            <div className="rounded-xl border border-ink-100 bg-white p-8 shadow-sm">
+              <h3 className="text-xl font-semibold text-ink-900">
+                Kedar Vishwakarma
               </h3>
               <p className="mt-2 text-sm font-medium text-violet-600">
                 Project Team Member
@@ -177,7 +189,19 @@ export default function Landing() {
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 text-sm text-ink-500">
           <Logo />
           <p>ResumeIQ is a college mini project. Scores are estimates, not employer ATS results.</p>
-          <div className="flex gap-5"><Link to="/login" className="hover:text-ink-900">Login</Link><Link to="/register" className="hover:text-ink-900">Create account</Link></div>
+
+          <div className="flex flex-wrap gap-5">
+            <Link to="/login" className="hover:text-ink-900">Login</Link>
+            <Link to="/register" className="hover:text-ink-900">Create account</Link>
+            <a
+              href="https://github.com/mishradipanshu621-cell/ResumeIQ"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-ink-900"
+            >
+              GitHub Repository ↗
+            </a>
+          </div>
         </div>
       </footer>
     </div>
